@@ -1,0 +1,43 @@
+/* Admin panel additions. Builds on style.css (sidebar, panels, tables, badges). */
+a.nav-link,a.btn,a.action-btn,a.text-btn{text-decoration:none}
+.sidebar-bottom .nav-menu{margin-bottom:14px}
+.flash{padding:12px 16px;border-radius:9px;margin-bottom:18px;font-size:12px;font-weight:600}
+.flash.ok{background:var(--green-soft);color:#0a7a54}.flash.err{background:var(--red-soft);color:#b8343d}
+.btn-danger{background:var(--red);color:#fff}
+.inline-form{display:inline-flex;align-items:center;gap:6px;margin:0}
+.row-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.form-control.mini{min-width:0;width:auto;padding:6px 8px}
+.add-panel{margin-bottom:17px;padding:0}
+.add-panel>summary{cursor:pointer;padding:16px 20px;font:800 14px Manrope;list-style:none}
+.add-panel>summary::-webkit-details-marker{display:none}
+.add-panel[open]>summary{border-bottom:1px solid var(--line)}
+.admin-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px 16px;padding:20px}
+.admin-form.single{grid-template-columns:1fr;padding:6px 0 0}
+.admin-form .form-actions{grid-column:1/-1;display:flex;gap:10px}
+.panel.narrow{max-width:640px}
+.pw summary{list-style:none;cursor:pointer}.pw summary::-webkit-details-marker{display:none}
+.pw[open]{flex-basis:100%}
+.kpi-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+tr.voided td{color:#aab3c1;text-decoration:line-through}
+tr.voided td:last-child{text-decoration:none}
+.items-cell{white-space:normal;min-width:180px;max-width:320px}
+.bars{display:flex;align-items:flex-end;gap:10px;height:210px;padding-top:6px}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;min-width:0}
+.bar-val{font-size:10px;color:var(--muted);height:14px;white-space:nowrap}
+.bar-track{flex:1;width:100%;display:flex;align-items:flex-end;background:#f3f6fa;border-radius:7px;overflow:hidden}
+.bar{width:100%;background:var(--navy);border-radius:7px 7px 0 0;min-height:2px}
+.bar-day{font-size:11px;font-weight:700;color:#64728a}
+@media(max-width:560px){.kpi-grid.two{grid-template-columns:1fr}.bars{gap:5px}.bar-val{display:none}}
+
+/* Product photos */
+.thumb{width:44px;height:44px;border-radius:9px;object-fit:cover;background:#f2f5f9;flex:none}
+.thumb.emo{display:inline-grid;place-items:center;font-size:22px}
+.name-cell{display:flex;align-items:center;gap:12px}
+.img-field{grid-column:1/-1}
+.img-current{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.img-current .thumb{width:88px;height:88px}
+.chk{display:flex;align-items:center;gap:7px;font-weight:600}
+.page-actions{display:flex;justify-content:flex-end;margin:-12px 0 17px}
+.product-print-group{flex-wrap:wrap;justify-content:flex-end}
+.product-print-group .btn{padding:8px 10px}
+@media(max-width:560px){.product-print-group{width:100%;display:grid;grid-template-columns:1fr 1fr}.page-actions{justify-content:flex-start;margin-top:-8px}}
